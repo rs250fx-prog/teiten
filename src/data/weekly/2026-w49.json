@@ -1,0 +1,818 @@
+{
+ "slug": "2026-w49",
+ "start": "2026-11-30",
+ "end": "2026-12-04",
+ "fetched": "2026-12-05 14:03 JST",
+ "assets": [
+  {
+   "key": "xau",
+   "label": "金（XAU/USD）",
+   "group": "metals",
+   "digits": 2,
+   "unit": "%",
+   "close": 3795.1,
+   "asof": "2026-12-04",
+   "prev": 3641.1,
+   "prev_asof": "2026-11-27",
+   "status": "読み取り",
+   "source": "USAGOLD 価格履歴（現物、山岳部時間15:00）"
+  },
+  {
+   "key": "xag",
+   "label": "銀（XAG/USD）",
+   "group": "metals",
+   "digits": 3,
+   "unit": "%",
+   "close": 45.68299865722656,
+   "asof": "2026-12-04",
+   "prev": 43.16699981689453,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance SI=F（日足終値・清算値）"
+  },
+  {
+   "key": "xpt",
+   "label": "プラチナ（XPT/USD）",
+   "group": "metals",
+   "digits": 2,
+   "unit": "%",
+   "close": 1351.0999755859375,
+   "asof": "2026-12-04",
+   "prev": 1313.9000244140625,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance PL=F（日足終値・清算値）"
+  },
+  {
+   "key": "xaujpy",
+   "label": "円建て金（XAU/JPY）",
+   "group": "metals",
+   "digits": 0,
+   "unit": "%",
+   "source": "算出：金（USAGOLD）× ドル円（ニューヨーク17時）",
+   "close": 609895.3165100097,
+   "prev": 580839.1770767212,
+   "asof": "2026-12-04",
+   "status": "読み取り"
+  },
+  {
+   "key": "us2y",
+   "label": "米2年債利回り",
+   "group": "rates",
+   "digits": 2,
+   "unit": "bp",
+   "close": 4.86,
+   "asof": "2026-12-03",
+   "prev": 4.69,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "米財務省 Daily Treasury nominal Yield Curve（2 Yr）"
+  },
+  {
+   "key": "us10y",
+   "label": "米10年債利回り",
+   "group": "rates",
+   "digits": 2,
+   "unit": "bp",
+   "close": 5.08,
+   "asof": "2026-12-03",
+   "prev": 4.94,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "米財務省 Daily Treasury nominal Yield Curve（10 Yr）"
+  },
+  {
+   "key": "us2s10s",
+   "label": "米2-10年スプレッド",
+   "group": "rates",
+   "digits": 2,
+   "unit": "bp",
+   "source": "算出：米10年債 − 米2年債（米財務省）",
+   "close": 0.21999999999999975,
+   "prev": 0.25,
+   "asof": "2026-12-03",
+   "status": "確定"
+  },
+  {
+   "key": "real10",
+   "label": "実質金利（TIPS10年）",
+   "group": "rates",
+   "digits": 2,
+   "unit": "bp",
+   "close": 2.95,
+   "asof": "2026-12-03",
+   "prev": 2.79,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "米財務省 Daily Treasury real Yield Curve（10 YR）"
+  },
+  {
+   "key": "bei10",
+   "label": "期待インフレ（10年BEI）",
+   "group": "rates",
+   "digits": 2,
+   "unit": "bp",
+   "close": 2.11,
+   "asof": "2026-12-04",
+   "prev": 2.15,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "FRED T10YIE"
+  },
+  {
+   "key": "jgb10",
+   "label": "日本10年債利回り",
+   "group": "rates",
+   "digits": 3,
+   "unit": "bp",
+   "close": 2.81,
+   "asof": "2026-12-03",
+   "prev": 2.709,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "財務省 国債金利情報"
+  },
+  {
+   "key": "dxy",
+   "label": "ドル指数 DXY",
+   "group": "fx",
+   "digits": 2,
+   "unit": "%",
+   "close": 104.9000015258789,
+   "asof": "2026-12-04",
+   "prev": 104.01000213623047,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance DX-Y.NYB（日足終値・清算値）"
+  },
+  {
+   "key": "usdjpy",
+   "label": "USD/JPY",
+   "group": "fx",
+   "digits": 2,
+   "unit": "%",
+   "close": 160.70599365234375,
+   "asof": "2026-12-04",
+   "prev": 159.5229949951172,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance JPY=X（ニューヨーク17時）"
+  },
+  {
+   "key": "eurusd",
+   "label": "EUR/USD",
+   "group": "fx",
+   "digits": 4,
+   "unit": "%",
+   "close": 1.0830715894699097,
+   "asof": "2026-12-04",
+   "prev": 1.0937328338623047,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance EURUSD=X（ニューヨーク17時）"
+  },
+  {
+   "key": "wti",
+   "label": "WTI原油",
+   "group": "commodities",
+   "digits": 2,
+   "unit": "%",
+   "close": 83.1500015258789,
+   "asof": "2026-12-04",
+   "prev": 83.08000183105469,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance CL=F（日足終値・清算値）"
+  },
+  {
+   "key": "brent",
+   "label": "Brent原油",
+   "group": "commodities",
+   "digits": 2,
+   "unit": "%",
+   "close": 91.62999725341797,
+   "asof": "2026-12-04",
+   "prev": 90.83999633789062,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance BZ=F（日足終値・清算値）",
+   "note": "限月交代の週。前週比は同じ限月（BZG27.NYM）どうしで出した"
+  },
+  {
+   "key": "copper",
+   "label": "銅（COMEX）",
+   "group": "commodities",
+   "digits": 4,
+   "unit": "%",
+   "close": 5.578000068664551,
+   "asof": "2026-12-04",
+   "prev": 5.517000198364258,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance HG=F（日足終値・清算値）"
+  },
+  {
+   "key": "spx",
+   "label": "S&P 500",
+   "group": "equities",
+   "digits": 2,
+   "unit": "%",
+   "close": 7297.06982421875,
+   "asof": "2026-12-04",
+   "prev": 7297.490234375,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^GSPC（日足終値・清算値）"
+  },
+  {
+   "key": "ndx",
+   "label": "Nasdaq総合",
+   "group": "equities",
+   "digits": 2,
+   "unit": "%",
+   "close": 24186.779296875,
+   "asof": "2026-12-04",
+   "prev": 24129.5,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^IXIC（日足終値・清算値）"
+  },
+  {
+   "key": "dji",
+   "label": "ダウ平均",
+   "group": "equities",
+   "digits": 2,
+   "unit": "%",
+   "close": 50760.7890625,
+   "asof": "2026-12-04",
+   "prev": 50774.94140625,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^DJI（日足終値・清算値）"
+  },
+  {
+   "key": "n225",
+   "label": "日経225",
+   "group": "equities",
+   "digits": 2,
+   "unit": "%",
+   "close": 59944.73046875,
+   "asof": "2026-12-04",
+   "prev": 58711.109375,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^N225（日足終値・清算値）"
+  },
+  {
+   "key": "btc",
+   "label": "BTC/USD",
+   "group": "crypto",
+   "digits": 0,
+   "unit": "%",
+   "close": 52885.58287820275,
+   "asof": "2026-12-04",
+   "prev": 60510.39794228515,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "CoinGecko 日次（UTC 0:00）"
+  },
+  {
+   "key": "vix",
+   "label": "VIX",
+   "group": "vol",
+   "digits": 2,
+   "unit": "%",
+   "close": 21.670000076293945,
+   "asof": "2026-12-04",
+   "prev": 23.809999465942383,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^VIX（日足終値・清算値）"
+  },
+  {
+   "key": "nkvi",
+   "label": "日経VI",
+   "group": "vol",
+   "digits": 2,
+   "unit": "%",
+   "close": 26.979999542236328,
+   "asof": "2026-12-04",
+   "prev": 28.90999984741211,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^NKVI.OS（日足終値・清算値）"
+  },
+  {
+   "key": "move",
+   "label": "MOVE指数",
+   "group": "vol",
+   "digits": 2,
+   "unit": "%",
+   "close": 90.43000030517578,
+   "asof": "2026-12-04",
+   "prev": 95.30000305175781,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "Yahoo Finance ^MOVE（日足終値・清算値）"
+  },
+  {
+   "key": "hy",
+   "label": "米HYスプレッド",
+   "group": "credit",
+   "digits": 2,
+   "unit": "bp",
+   "close": 3.48,
+   "asof": "2026-12-03",
+   "prev": 3.68,
+   "prev_asof": "2026-11-27",
+   "status": "確定",
+   "source": "FRED BAMLH0A0HYM2"
+  }
+ ],
+ "ratios": [
+  {
+   "key": "gold_silver",
+   "label": "金/銀",
+   "digits": 2,
+   "gloss": "金が銀の何倍か。上がる週は不安の買い、下がる週は商品全体の買い",
+   "value": 82.8164,
+   "prev": 84.3144,
+   "history": [
+    {
+     "week_end": "2026-07-24",
+     "value": 69.4013
+    },
+    {
+     "week_end": "2026-07-31",
+     "value": 71.3132
+    },
+    {
+     "week_end": "2026-08-07",
+     "value": 69.4704
+    },
+    {
+     "week_end": "2026-08-14",
+     "value": 68.2788
+    },
+    {
+     "week_end": "2026-08-21",
+     "value": 67.3797
+    },
+    {
+     "week_end": "2026-08-28",
+     "value": 67.6155
+    },
+    {
+     "week_end": "2026-09-04",
+     "value": 67.779
+    },
+    {
+     "week_end": "2026-09-11",
+     "value": 68.2979
+    },
+    {
+     "week_end": "2026-09-18",
+     "value": 66.4839
+    },
+    {
+     "week_end": "2026-09-25",
+     "value": 67.2613
+    },
+    {
+     "week_end": "2026-10-02",
+     "value": 69.3983
+    },
+    {
+     "week_end": "2026-10-09",
+     "value": 69.4956
+    },
+    {
+     "week_end": "2026-10-16",
+     "value": 73.3591
+    },
+    {
+     "week_end": "2026-10-23",
+     "value": 74.6197
+    },
+    {
+     "week_end": "2026-10-30",
+     "value": 79.4122
+    },
+    {
+     "week_end": "2026-11-06",
+     "value": 78.6615
+    },
+    {
+     "week_end": "2026-11-13",
+     "value": 79.2621
+    },
+    {
+     "week_end": "2026-11-20",
+     "value": 85.6683
+    },
+    {
+     "week_end": "2026-11-27",
+     "value": 84.3144
+    },
+    {
+     "week_end": "2026-12-04",
+     "value": 82.8164
+    }
+   ],
+   "source": "算出：COMEX 金先物（GC=F）÷ SI=F（Yahoo Finance、各週の最後の取引日）"
+  },
+  {
+   "key": "gold_oil",
+   "label": "金/原油",
+   "digits": 2,
+   "gloss": "金1オンスで買える原油の量（バレル）。上がる週は景気の不安、下がる週はインフレ・供給の材料",
+   "value": 45.4997,
+   "prev": 43.8084,
+   "history": [
+    {
+     "week_end": "2026-07-24",
+     "value": 45.5806
+    },
+    {
+     "week_end": "2026-07-31",
+     "value": 48.506
+    },
+    {
+     "week_end": "2026-08-07",
+     "value": 56.2765
+    },
+    {
+     "week_end": "2026-08-14",
+     "value": 53.8507
+    },
+    {
+     "week_end": "2026-08-21",
+     "value": 53.7629
+    },
+    {
+     "week_end": "2026-08-28",
+     "value": 54.3153
+    },
+    {
+     "week_end": "2026-09-04",
+     "value": 48.9353
+    },
+    {
+     "week_end": "2026-09-11",
+     "value": 44.067
+    },
+    {
+     "week_end": "2026-09-18",
+     "value": 44.1166
+    },
+    {
+     "week_end": "2026-09-25",
+     "value": 46.7612
+    },
+    {
+     "week_end": "2026-10-02",
+     "value": 45.6843
+    },
+    {
+     "week_end": "2026-10-09",
+     "value": 45.9042
+    },
+    {
+     "week_end": "2026-10-16",
+     "value": 41.2297
+    },
+    {
+     "week_end": "2026-10-23",
+     "value": 38.8099
+    },
+    {
+     "week_end": "2026-10-30",
+     "value": 37.4462
+    },
+    {
+     "week_end": "2026-11-06",
+     "value": 44.8629
+    },
+    {
+     "week_end": "2026-11-13",
+     "value": 43.8832
+    },
+    {
+     "week_end": "2026-11-20",
+     "value": 41.86
+    },
+    {
+     "week_end": "2026-11-27",
+     "value": 43.8084
+    },
+    {
+     "week_end": "2026-12-04",
+     "value": 45.4997
+    }
+   ],
+   "source": "算出：COMEX 金先物（GC=F）÷ CL=F（Yahoo Finance、各週の最後の取引日）"
+  },
+  {
+   "key": "gold_copper",
+   "label": "金/銅",
+   "digits": 0,
+   "gloss": "金と景気の代理（銅）の比。上がる週は景気への不安、下がる週は景気への期待",
+   "value": 678.2539,
+   "prev": 659.7064,
+   "history": [
+    {
+     "week_end": "2026-07-24",
+     "value": 644.1139
+    },
+    {
+     "week_end": "2026-07-31",
+     "value": 638.1293
+    },
+    {
+     "week_end": "2026-08-07",
+     "value": 669.6142
+    },
+    {
+     "week_end": "2026-08-14",
+     "value": 672.3691
+    },
+    {
+     "week_end": "2026-08-21",
+     "value": 711.3914
+    },
+    {
+     "week_end": "2026-08-28",
+     "value": 690.3231
+    },
+    {
+     "week_end": "2026-09-04",
+     "value": 678.5812
+    },
+    {
+     "week_end": "2026-09-11",
+     "value": 681.49
+    },
+    {
+     "week_end": "2026-09-18",
+     "value": 668.9191
+    },
+    {
+     "week_end": "2026-09-25",
+     "value": 645.3887
+    },
+    {
+     "week_end": "2026-10-02",
+     "value": 641.1429
+    },
+    {
+     "week_end": "2026-10-09",
+     "value": 634.7459
+    },
+    {
+     "week_end": "2026-10-16",
+     "value": 640.1929
+    },
+    {
+     "week_end": "2026-10-23",
+     "value": 618.8851
+    },
+    {
+     "week_end": "2026-10-30",
+     "value": 603.6851
+    },
+    {
+     "week_end": "2026-11-06",
+     "value": 655.3393
+    },
+    {
+     "week_end": "2026-11-13",
+     "value": 639.2466
+    },
+    {
+     "week_end": "2026-11-20",
+     "value": 641.8477
+    },
+    {
+     "week_end": "2026-11-27",
+     "value": 659.7064
+    },
+    {
+     "week_end": "2026-12-04",
+     "value": 678.2539
+    }
+   ],
+   "source": "算出：COMEX 金先物（GC=F）÷ HG=F（Yahoo Finance、各週の最後の取引日）"
+  }
+ ],
+ "ranges": [
+  {
+   "label": "金（COMEX 先物）",
+   "high": 3821.8,
+   "low": 3594.8,
+   "open": 3684.1,
+   "close": 3783.3,
+   "digits": 1,
+   "source": "Yahoo Finance GC=F（日足）"
+  },
+  {
+   "label": "銀（COMEX 先物）",
+   "high": 46.415,
+   "low": 42.0,
+   "open": 43.48,
+   "close": 45.683,
+   "digits": 3,
+   "source": "Yahoo Finance SI=F（日足）"
+  },
+  {
+   "label": "USD/JPY",
+   "high": 161.48,
+   "low": 159.37,
+   "open": 159.57,
+   "close": 160.71,
+   "digits": 2,
+   "source": "Yahoo Finance JPY=X（1時間足）"
+  }
+ ],
+ "cot": [
+  {
+   "label": "金（COMEX）",
+   "who": "マネージド・マネー",
+   "history": [
+    {
+     "date": "2026-11-10",
+     "net": 112341
+    },
+    {
+     "date": "2026-11-17",
+     "net": 102942
+    },
+    {
+     "date": "2026-11-24",
+     "net": 101411
+    },
+    {
+     "date": "2026-12-01",
+     "net": 92294
+    }
+   ],
+   "status": "確定",
+   "source": "CFTC Commitments of Traders（火曜時点、金曜公表）"
+  },
+  {
+   "label": "銀（COMEX）",
+   "who": "マネージド・マネー",
+   "history": [
+    {
+     "date": "2026-11-10",
+     "net": 3615
+    },
+    {
+     "date": "2026-11-17",
+     "net": 1280
+    },
+    {
+     "date": "2026-11-24",
+     "net": -915
+    },
+    {
+     "date": "2026-12-01",
+     "net": -1137
+    }
+   ],
+   "status": "確定",
+   "source": "CFTC Commitments of Traders（火曜時点、金曜公表）"
+  },
+  {
+   "label": "WTI原油（NYMEX）",
+   "who": "マネージド・マネー",
+   "history": [
+    {
+     "date": "2026-11-10",
+     "net": 25714
+    },
+    {
+     "date": "2026-11-17",
+     "net": 15814
+    },
+    {
+     "date": "2026-11-24",
+     "net": 11914
+    },
+    {
+     "date": "2026-12-01",
+     "net": 11962
+    }
+   ],
+   "status": "確定",
+   "source": "CFTC Commitments of Traders（火曜時点、金曜公表）"
+  },
+  {
+   "label": "円（CME）",
+   "who": "レバレッジド・ファンド",
+   "history": [
+    {
+     "date": "2026-11-10",
+     "net": -16855
+    },
+    {
+     "date": "2026-11-17",
+     "net": -23790
+    },
+    {
+     "date": "2026-11-24",
+     "net": -7682
+    },
+    {
+     "date": "2026-12-01",
+     "net": -25512
+    }
+   ],
+   "status": "確定",
+   "source": "CFTC Commitments of Traders（火曜時点、金曜公表）"
+  }
+ ],
+ "btc_etf": {
+  "status": "確定",
+  "total": -1799.0,
+  "days": [
+   {
+    "date": "2026-11-30",
+    "flow": -423.5
+   },
+   {
+    "date": "2026-12-01",
+    "flow": -314.4
+   },
+   {
+    "date": "2026-12-02",
+    "flow": 190.2
+   },
+   {
+    "date": "2026-12-03",
+    "flow": -715.6
+   },
+   {
+    "date": "2026-12-04",
+    "flow": -535.7
+   }
+  ],
+  "note": "",
+  "source": "Farside Investors（米国の現物ETF合計、百万ドル）"
+ },
+ "fedwatch": {
+  "status": "確定",
+  "effr": 3.89,
+  "effr_asof": "2026-12-03",
+  "meetings": [
+   {
+    "meeting": "2026-12-09",
+    "contract": "ZQZ26.CBT",
+    "pre": 3.89,
+    "post": 4.144,
+    "move_bp": 25.4,
+    "hikes": 1.01
+   },
+   {
+    "meeting": "2027-01-27",
+    "contract": "ZQG27.CBT",
+    "pre": 4.144,
+    "post": 4.31,
+    "move_bp": 16.6,
+    "hikes": 0.67
+   }
+  ],
+  "source": "算出：CBOT FF金利先物（Yahoo Finance）と FRED EFFR。CME FedWatch の値そのものではない"
+ },
+ "correlation": {
+  "status": "確定",
+  "window": 8,
+  "pairs": [
+   {
+    "label": "実質金利（TIPS10年）",
+    "r": 0.29,
+    "n": 8,
+    "unit": "週間の変化（bp）"
+   },
+   {
+    "label": "ドル指数 DXY",
+    "r": 0.04,
+    "n": 8,
+    "unit": "週間の変化率"
+   },
+   {
+    "label": "Nasdaq総合",
+    "r": 0.54,
+    "n": 8,
+    "unit": "週間の変化率"
+   },
+   {
+    "label": "BTC/USD",
+    "r": 0.28,
+    "n": 8,
+    "unit": "週間の変化率（金曜 UTC 0:00）"
+   }
+  ],
+  "base": "金（COMEX 先物 GC=F）の週間変化率",
+  "source": "算出：Yahoo Finance・FRED DFII10・CoinGecko。各週の最後の取引日どうしの変化"
+ }
+}
